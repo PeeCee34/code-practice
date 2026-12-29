@@ -1,6 +1,15 @@
+# Pattern: set lookup for repeats
+# Trick: check each IP against the seen set before adding it
+# Edge case: an empty list or all-unique IPs returns False
+
+
 def has_duplicate_ips(ips):
-    # your code here
-    pass
+    seen = set()
+    for ip in ips:
+        if ip in seen:
+            return True
+        seen.add(ip)
+    return False
 
 
 if __name__ == "__main__":

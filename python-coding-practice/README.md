@@ -4,7 +4,7 @@ Python coding practice for cybersecurity and software engineering interviews. I 
 
 ## Goal:
 - 50 solved and reviewed problems by spring 2027
-- Current progress: 1 of 50 solved and reviewed
+- Current progress: 3 of 50 solved and reviewed
 - First set sent: December 28, 2026
 
 ## Topic order:
@@ -16,6 +16,6 @@ Arrays and strings, hash maps, two pointers, sliding window, stacks and queues, 
 - Watch out: what edge case could break it?
 
 ## Sets:
-- Arrays and strings, Week 1 (December 28, 2026): Two Sum (solved and reviewed December 29, 2026), First Unique Character, Duplicate Login IPs
+- Arrays and strings, Week 1 (December 28, 2026): Two Sum, First Unique Character, Duplicate Login IPs (all solved and reviewed December 29, 2026; Week 1 complete)
 
 Copyright © 2026 Pore Camara. All rights reserved.
